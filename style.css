@@ -1,0 +1,292 @@
+/* ===============================
+   GOOGLE FONT IMPORT
+================================ */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap");
+
+/* ===============================
+   GLOBAL RESET
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: #222;
+}
+
+/* ===============================
+   NAVBAR
+================================ */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  width: 100%;
+  padding: 15px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.logo {
+  width: 45px;
+  border-radius: 50%;
+}
+
+.nav-center a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #222;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-center a:hover {
+  color: #0077ff;
+}
+
+.cta-btn {
+  padding: 10px 18px;
+  background: #0077ff;
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.cta-btn:hover {
+  background: #005ed1;
+}
+
+/* ===============================
+   HERO SECTION
+================================ */
+.hero {
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.parallax-layer {
+  position: absolute;
+  width: 120%;
+  height: 120%;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.2s ease-out;
+}
+
+/* LAYER IMAGES */
+.layer1 {
+  background-image: url("https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1600");
+}
+.layer2 {
+  background-image: url("https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=1600");
+  opacity: 0.5;
+}
+.layer3 {
+  background-image: url("https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1600");
+  opacity: 0.3;
+}
+
+.hero-content {
+  position: relative;
+  text-align: center;
+  max-width: 700px;
+  padding: 20px;
+  color: white;
+  z-index: 10;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+}
+
+.hero-content p {
+  margin-top: 15px;
+  font-size: 1.1rem;
+}
+
+/* ===============================
+   SECTION GENERAL
+================================ */
+section {
+  padding: 80px 8%;
+}
+
+h2 {
+  text-align: center;
+  font-size: 2.2rem;
+}
+
+.section-intro {
+  text-align: center;
+  margin: 15px auto 50px;
+  max-width: 600px;
+  color: gray;
+}
+
+/* ===============================
+   ABOUT SECTION
+================================ */
+.about-container {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.about-box {
+  background: #f9f9f9;
+  padding: 30px;
+  border-radius: 20px;
+}
+
+.social-icons a {
+  margin-right: 15px;
+  font-size: 1.3rem;
+  color: #0077ff;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: black;
+}
+
+/* ===============================
+   SERVICES SECTION
+================================ */
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.service-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.service-card i {
+  font-size: 2.5rem;
+  color: #0077ff;
+  margin-bottom: 15px;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* ===============================
+   FOOTER
+================================ */
+.footer {
+  background: #111;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 60px 8%;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-logo {
+  width: 50px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.footer-col a {
+  display: block;
+  margin: 8px 0;
+  text-decoration: none;
+  color: gray;
+}
+
+.footer-col a:hover {
+  color: white;
+}
+
+.footer-social a {
+  font-size: 1.4rem;
+  margin-right: 15px;
+  color: white;
+}
+
+/* ===============================
+   WHATSAPP BUTTON
+================================ */
+.whatsapp-btn {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #25d366;
+  color: white;
+  font-size: 1.8rem;
+  padding: 15px;
+  border-radius: 50%;
+  z-index: 999;
+  transition: 0.3s;
+}
+
+.whatsapp-btn:hover {
+  transform: scale(1.1);
+}
+
+/* ===============================
+   REVEAL ANIMATION
+================================ */
+.reveal {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: 1s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===============================
+   RESPONSIVE DESIGN
+================================ */
+@media (max-width: 900px) {
+  .about-container {
+    flex-direction: column;
+  }
+
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .nav-center {
+    display: none;
+  }
+}
